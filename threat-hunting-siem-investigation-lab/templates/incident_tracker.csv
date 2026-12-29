@@ -1,0 +1,4 @@
+case_id,alert_id,asset,hypothesis,severity,status,evidence_needed,evidence_status,owner
+SOC-2026-014,ALT-001,WS-FIN-014,PowerShell + DNS correlation,High,Investigating,"Endpoint command line, script content, process hash",Pending,SOC Analyst
+SOC-2026-015,ALT-002,VPN-GW-01,Repeated VPN failures,High,Investigating,"Successful sign-in, MFA outcome, source enrichment",Pending,SOC Analyst
+SOC-2026-016,ALT-003,WS-HR-022,Failed logon burst,Medium,Closed - Benign,No subsequent success in supplied sample,Reviewed,SOC Analyst

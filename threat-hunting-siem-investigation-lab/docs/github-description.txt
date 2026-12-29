@@ -1,0 +1,1 @@
+Defensive threat hunting and SIEM investigation portfolio lab featuring synthetic Windows-style telemetry, alert triage, endpoint/identity/DNS/network correlation, KQL and SPL hunts, Python automation, event timelines, and an incident investigation report.

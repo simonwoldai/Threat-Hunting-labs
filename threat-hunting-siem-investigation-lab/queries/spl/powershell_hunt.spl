@@ -1,0 +1,5 @@
+index=wineventlog (EventCode=4104 OR EventCode=4688)
+| eval process=coalesce(NewProcessName, ProcessName, Image)
+| search process="*powershell.exe*" OR ScriptBlockText="*EncodedCommand*"
+| stats count min(_time) as first_seen max(_time) as last_seen values(ComputerName) as hosts values(User) as users by process
+| convert ctime(first_seen) ctime(last_seen)

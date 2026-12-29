@@ -1,0 +1,121 @@
+timestamp_utc,event_type,hostname,source_ip,user,event_id,activity,outcome,severity,analyst_note
+2026-12-10T08:02:11Z,AUTH,WS-FIN-014,10.20.4.18,j.smith,4624,Successful logon,Success,Low,Interactive logon from usual subnet
+2026-12-10T08:05:34Z,AUTH,WS-FIN-014,10.20.4.18,j.smith,4625,Failed logon,Failure,Medium,Single failed attempt
+2026-12-10T08:07:02Z,AUTH,WS-FIN-014,10.20.4.18,j.smith,4624,Successful logon,Success,Low,Normal user activity
+2026-12-10T08:12:40Z,PROCESS,WS-FIN-014,10.20.4.18,j.smith,4688,powershell.exe launched,Observed,Medium,PowerShell started by user
+2026-12-10T08:13:02Z,PROCESS,WS-FIN-014,10.20.4.18,j.smith,4104,Script block logged,Observed,High,Encoded-command keyword in command-line telemetry; inspect context
+2026-12-10T08:14:20Z,DNS,WS-FIN-014,10.20.4.18,j.smith,DNS-QUERY,Unusual domain lookup,Observed,High,Newly observed domain with low prevalence in lab
+2026-12-10T08:16:51Z,NETWORK,WS-FIN-014,10.20.4.18,j.smith,FW-ALLOW,Outbound connection,Observed,Medium,Outbound connection shortly after unusual DNS query
+2026-12-10T08:21:19Z,AUTH,SRV-AD-01,10.20.1.10,svc_backup,4624,Service logon,Success,Low,Expected scheduled service
+2026-12-10T08:24:00Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4625,Failed logon,Failure,Medium,Two failed attempts; no success observed
+2026-12-10T08:29:44Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Service process started,Observed,Low,Expected application service
+2026-12-10T08:33:09Z,AUTH,VPN-GW-01,198.51.100.77,unknown,VPN-FAIL,VPN authentication failure,Failure,High,Repeated authentication failures from one test source
+2026-12-10T08:34:11Z,AUTH,VPN-GW-01,198.51.100.77,unknown,VPN-FAIL,VPN authentication failure,Failure,High,Repeated authentication failures from one test source
+2026-12-10T08:35:13Z,AUTH,VPN-GW-01,198.51.100.77,unknown,VPN-FAIL,VPN authentication failure,Failure,High,Repeated authentication failures from one test source
+2026-12-10T08:36:21Z,AUTH,VPN-GW-01,198.51.100.77,unknown,VPN-FAIL,VPN authentication failure,Failure,High,Repeated authentication failures from one test source
+2026-12-10T08:37:30Z,AUTH,VPN-GW-01,198.51.100.77,unknown,VPN-FAIL,VPN authentication failure,Failure,High,Repeated authentication failures from one test source
+2026-12-10T08:42:02Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Common business domain
+2026-12-10T08:45:45Z,AUTH,WS-FIN-014,10.20.4.18,j.smith,4624,Successful logon,Success,Low,Follow-on interactive session
+2026-12-10T08:48:10Z,PROCESS,WS-FIN-014,10.20.4.18,j.smith,4688,cmd.exe launched,Observed,Medium,Child process requires analyst review
+2026-12-10T09:01:33Z,NETWORK,WS-FIN-014,10.20.4.18,j.smith,FW-DENY,Outbound connection denied,Blocked,Medium,Connection blocked by perimeter policy
+2026-12-10T09:11:08Z,AUTH,WS-ENG-031,10.20.7.31,r.patel,4624,Successful logon,Success,Low,Usual working-hours logon
+2026-12-10T10:00:00Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:01:13Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:02:26Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:03:39Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:04:52Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:05:05Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:06:18Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:07:31Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:08:44Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:09:57Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:10:10Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:11:23Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:12:36Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:13:49Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:14:02Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:15:15Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:16:28Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:17:41Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:18:54Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:19:07Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:20:20Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:21:33Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:22:46Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:23:59Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:24:12Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:25:25Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:26:38Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:27:51Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:28:04Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:29:17Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:30:30Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:31:43Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:32:56Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:33:09Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:34:22Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:35:35Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:36:48Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:37:01Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:38:14Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:39:27Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:40:40Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:41:53Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:42:06Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:43:19Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:44:32Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:45:45Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:46:58Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:47:11Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:48:24Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:49:37Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:50:50Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:51:03Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:52:16Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:53:29Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:54:42Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:55:55Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:56:08Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:57:21Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:58:34Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T10:59:47Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:00:00Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:01:13Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:02:26Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:03:39Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:04:52Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:05:05Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:06:18Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:07:31Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:08:44Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:09:57Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:10:10Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:11:23Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:12:36Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:13:49Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:14:02Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:15:15Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:16:28Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:17:41Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:18:54Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:19:07Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:20:20Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:21:33Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:22:46Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:23:59Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:24:12Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:25:25Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:26:38Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:27:51Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:28:04Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:29:17Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:30:30Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:31:43Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:32:56Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:33:09Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:34:22Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:35:35Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:36:48Z,AUTH,WS-HR-022,10.20.5.22,m.lee,4624,Successful logon,Success,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:37:01Z,DNS,WS-MKT-008,10.20.6.8,a.khan,DNS-QUERY,Routine domain lookup,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:38:14Z,PROCESS,SRV-APP-02,10.20.2.12,svc_app,4688,Approved process started,Observed,Low,Synthetic baseline event; included for hunt context
+2026-12-10T11:39:27Z,NETWORK,WS-ENG-031,10.20.7.31,r.patel,FW-ALLOW,Outbound connection,Allowed,Low,Synthetic baseline event; included for hunt context

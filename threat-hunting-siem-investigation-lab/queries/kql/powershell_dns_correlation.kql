@@ -1,0 +1,18 @@
+// Hunt 1: correlate PowerShell, DNS, and network events by device and time.
+// Adapt table/field names to your Microsoft Sentinel data connectors.
+let lookback = 1d;
+let PowerShellEvents =
+    DeviceProcessEvents
+    | where Timestamp > ago(lookback)
+    | where FileName =~ "powershell.exe"
+    | project DeviceName, AccountName, ProcessTime=Timestamp, ProcessCommandLine;
+let DnsEvents =
+    DeviceNetworkEvents
+    | where Timestamp > ago(lookback)
+    | where ActionType has "Dns"
+    | project DeviceName, DnsTime=Timestamp, RemoteUrl;
+PowerShellEvents
+| join kind=inner DnsEvents on DeviceName
+| where DnsTime between (ProcessTime .. ProcessTime + 10m)
+| project DeviceName, AccountName, ProcessTime, ProcessCommandLine, DnsTime, RemoteUrl
+| order by ProcessTime desc

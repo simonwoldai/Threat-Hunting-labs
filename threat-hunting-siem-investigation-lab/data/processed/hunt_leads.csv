@@ -1,0 +1,3 @@
+hunt_id,hostname,user,signal,evidence_count,assessment
+HUNT-001,WS-FIN-014,j.smith,PowerShell + DNS + outbound sequence,3,"High-priority lead; validate script content, domain reputation, and destination"
+HUNT-002,VPN-GW-01,unknown,Repeated VPN failures from 198.51.100.77,5,Investigate source reputation and check for subsequent successful authentication

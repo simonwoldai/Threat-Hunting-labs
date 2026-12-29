@@ -1,0 +1,5 @@
+alert_id,created_utc,hostname,alert_name,severity,status,initial_triage
+ALT-001,2026-12-10T08:13:02Z,WS-FIN-014,PowerShell command-line anomaly,High,Open,"Correlate process, user, DNS, and network telemetry"
+ALT-002,2026-12-10T08:33:09Z,VPN-GW-01,Repeated VPN authentication failures,High,Investigating,Determine whether attempts preceded a successful login
+ALT-003,2026-12-10T08:24:00Z,WS-HR-022,Multiple failed logons,Medium,Closed - Benign,Low volume; no subsequent successful authentication in sample
+ALT-004,2026-12-10T09:01:33Z,WS-FIN-014,Outbound connection blocked,Medium,Monitoring,Blocked event; correlate with endpoint timeline
